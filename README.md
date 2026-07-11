@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there 🙋‍♂️
 
-<!--
-**tejasbankar99/TejasBankar99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Tejas Bankar**, a B.Tech Computer Engineering student at **VIT Pune**.
 
-Here are some ideas to get you started:
+🎓 Computer Engineering Student  
+💻 Passionate about Software Development & AI/ML  
+🌱 Currently learning **Data Structures & Algorithms, React, and Node.js**  
+🤝 Exploring **Open Source** and building real-world projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+**Languages**  
+C • C++ • Python • Java • JavaScript • SQL • PHP
+
+**Web Development**  
+HTML • CSS • React • Node.js
+
+**Tools**  
+Git • GitHub • VS Code • MySQL • XAMPP
+
+---
+
+## 🎯 Current Focus
+
+- 📚 Solving DSA problems
+- 🚀 Building real-world projects
+- 🏆 Participating in hackathons
+- 🌱 Learning something new every day
+
+---
+
+> **"I build what I imagine."** 🚀
