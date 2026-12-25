@@ -51,13 +51,17 @@ I'm focused on building full-stack applications with Java, Spring Boot, and mode
 🤖 AI/ML	Exploring practical applications
 
 <h2 align="left">📊 GitHub Analytics</h2><p align="center">
-  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tejasbankar99&theme=tokyonight" alt="Tejas's GitHub profile summary">
-</p><p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tejasbankar99&theme=tokyonight" alt="Tejas's GitHub statistics">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tejasbankar99&theme=tokyonight" alt="Most used languages by commits">
-</p><p align="center">
-  <img src="https://streak-stats.demolab.com?user=tejasbankar99&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-</p>
+  <img height="135" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tejasbankar99&theme=tokyonight" alt="Tejas's GitHub contribution activity over the last year">
+</p><table align="center" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center" valign="middle">
+      <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tejasbankar99&theme=tokyonight" alt="Tejas's GitHub statistics">
+    </td>
+    <td align="center" valign="middle">
+      <img height="165" src="https://streak-stats.demolab.com?user=tejasbankar99&theme=tokyonight&hide_border=true&card_width=420&card_height=165" alt="Tejas's GitHub contribution streak">
+    </td>
+  </tr>
+</table>
 <p align="center">
   <em>"Building, breaking, learning, and building again."</em>
   <br><br>
