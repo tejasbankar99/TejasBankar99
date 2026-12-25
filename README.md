@@ -1,22 +1,22 @@
-<h1 align="center">Hey, I'm Tejas Bankar 👋</h1><h3 align="center">Java Full Stack Developer · Computer Engineering Student · Backend & AI/ML Enthusiast</h3><p align="center">
-  <a href="https://github.com/tejasbankar99">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
+<h1 align="center">Hey, I'm Tejas Bankar 👋</h1><h3 align="center">Java Full Stack Developer | Spring Boot | React | REST APIs | AI/ML Explorer</h3><p align="center">
   <a href="https://www.linkedin.com/in/tejas-bankar-88042a32a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://x.com/TejasBankak99">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://leetcode.com/u/Tejasbankar05/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
+    <img src="https://img.shields.io/badge/LeetCode-Tejasbankar05-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode">
+  </a>
+  <a href="https://x.com/TejasBankak99">
+    <img src="https://img.shields.io/badge/X-@TejasBankak99-000000?style=flat-square&logo=x&logoColor=white" alt="X">
+  </a>
+  <a href="mailto:bankartejas05@gmail.com">
+    <img src="https://img.shields.io/badge/Email-bankartejas05%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p><p align="center">
   <em>Curious mind. Constant learner. Building one project at a time.</em>
 </p>👨‍💻 About Me
 I'm a third-year B.Tech Computer Engineering student at Vishwakarma Institute of Technology (VIT), Pune.
 
-I like turning ideas into practical applications, solving problems through code, and exploring technologies that can make a difference.
+I'm focused on building full-stack applications with Java, Spring Boot, and modern frontend technologies. I enjoy working with REST APIs and databases, strengthening my problem-solving skills, and exploring how AI/ML can be integrated into real-world software.
 - 🎓 Computer Engineering student at VIT Pune
 - 💻 Interested in software development and backend engineering
 - 🧠 Practising Data Structures & Algorithms with Java
@@ -58,9 +58,9 @@ Area	Focus
 </p>🤝 Let's Connect
 <p align="center">
   <a href="https://www.linkedin.com/in/tejas-bankar-88042a32a/">LinkedIn</a> &nbsp; • &nbsp;
-  <a href="https://github.com/tejasbankar99">GitHub</a> &nbsp; • &nbsp;
+  <a href="https://leetcode.com/u/Tejasbankar05/">LeetCode</a> &nbsp; • &nbsp;
   <a href="https://x.com/TejasBankak99">X</a> &nbsp; • &nbsp;
-  <a href="https://leetcode.com/u/Tejasbankar05/">LeetCode</a>
+  <a href="mailto:bankartejas05@gmail.com">Email</a>
 </p><p align="center">
   <em>"Building, breaking, learning, and building again."</em>
   <br><br>
