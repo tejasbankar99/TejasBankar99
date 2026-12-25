@@ -13,8 +13,8 @@
   </a>
 </p><p align="center">
   <em>Curious mind. Constant learner. Building one project at a time.</em>
-</p>👨‍💻 About Me
-I'm a third-year B.Tech Computer Engineering student at Vishwakarma Institute of Technology (VIT), Pune.
+</p>
+<h2 align="left">👨‍💻 About Me</h2>I'm a third-year B.Tech Computer Engineering student at Vishwakarma Institute of Technology (VIT), Pune.
 
 I'm focused on building full-stack applications with Java, Spring Boot, and modern frontend technologies. I enjoy working with REST APIs and databases, strengthening my problem-solving skills, and exploring how AI/ML can be integrated into real-world software.
 - 🎓 Computer Engineering student at VIT Pune
@@ -22,8 +22,8 @@ I'm focused on building full-stack applications with Java, Spring Boot, and mode
 - 🧠 Practising Data Structures & Algorithms with Java
 - 🌱 Exploring Spring Boot, AI/ML, and modern web technologies
 - 🤝 Open to collaborations, hackathons, and open-source projects
-⚡ Tech Stack
-<p>
+
+<h2 align="left">⚡ Tech Stack</h2><p>
   <strong>Languages</strong><br>
   <img src="https://skillicons.dev/icons?i=java,python,js,sql" alt="Java, Python, JavaScript and SQL">
 </p><p>
@@ -42,26 +42,23 @@ I'm focused on building full-stack applications with Java, Spring Boot, and mode
   <img src="https://img.shields.io/badge/DBMS-0A7EA4?style=for-the-badge" alt="DBMS">
   <img src="https://img.shields.io/badge/Operating_Systems-238636?style=for-the-badge" alt="Operating Systems">
   <img src="https://img.shields.io/badge/Computer_Networks-D97706?style=for-the-badge" alt="Computer Networks">
-</p>🌱 Currently Working On
-Area	Focus
+</p>
+<h2 align="left">🌱 Currently Working On</h2>Area	Focus
 ☕ Java	DSA and problem solving
 ⚙️ Backend	Spring Boot and REST APIs
 🗄️ Databases	SQL, DBMS and database design
 🧩 CS Fundamentals	OOP, OS and Computer Networks
 🤖 AI/ML	Exploring practical applications
-📊 GitHub Analytics
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tejasbankar99&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Tejas's GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasbankar99&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
+
+<h2 align="left">📊 GitHub Analytics</h2><p align="center">
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tejasbankar99&theme=tokyonight" alt="Tejas's GitHub profile summary">
+</p><p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tejasbankar99&theme=tokyonight" alt="Tejas's GitHub statistics">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tejasbankar99&theme=tokyonight" alt="Most used languages by commits">
 </p><p align="center">
   <img src="https://streak-stats.demolab.com?user=tejasbankar99&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-</p>🤝 Let's Connect
+</p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/tejas-bankar-88042a32a/">LinkedIn</a> &nbsp; • &nbsp;
-  <a href="https://leetcode.com/u/Tejasbankar05/">LeetCode</a> &nbsp; • &nbsp;
-  <a href="https://x.com/TejasBankak99">X</a> &nbsp; • &nbsp;
-  <a href="mailto:bankartejas05@gmail.com">Email</a>
-</p><p align="center">
   <em>"Building, breaking, learning, and building again."</em>
   <br><br>
   <strong>I build what I imagine.</strong>
