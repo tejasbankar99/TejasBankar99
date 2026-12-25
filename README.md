@@ -51,7 +51,7 @@ I'm focused on building full-stack applications with Java, Spring Boot, and mode
 🤖 AI/ML	Exploring practical applications
 
 <h2 align="left">📊 GitHub Analytics</h2><p align="center">
-  <img height="135" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tejasbankar99&theme=tokyonight" alt="Tejas's GitHub contribution activity over the last year">
+ 
 </p><table align="center" border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td align="center" valign="middle" width="60%">
