@@ -16,25 +16,25 @@ I enjoy turning ideas into practical applications, solving problems through code
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+**Programming Languages**  
 `Java` `Python` `SQL`
 
-**Python Libraries**
+**Python Libraries**  
 `NumPy` `Pandas` `Matplotlib`
 
-**Frontend Development**
+**Frontend Development**  
 `HTML5` `CSS3` `JavaScript` `React.js`
 
-**Backend & Frameworks**
+**Backend & Frameworks**  
 `Spring Boot` `Spring MVC` `Spring Security` `Spring Data JPA` `Hibernate` `REST APIs`
 
-**Databases**
+**Databases**  
 `MySQL` `PostgreSQL` `MongoDB`
 
-**Tools & Platforms**
+**Tools & Platforms**  
 `Git` `GitHub` `Postman` `Maven` `IntelliJ IDEA`
 
-**Core Computer Science**
+**Core Computer Science**  
 `Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks`
 
 ---
@@ -42,15 +42,12 @@ I enjoy turning ideas into practical applications, solving problems through code
 ## 🚀 Featured Projects
 
 ### MediLocker
-
 A privacy-focused digital healthcare platform designed for secure medical record management, patient-controlled access, and AI-assisted health insights.
 
 ### IoT-Based Migraine Relief Headset
-
 An IoT-enabled healthcare solution integrating vibration therapy, guided breathing, and music therapy for migraine relief.
 
 ### More Projects
-
 Explore my other repositories and experiments on [GitHub](https://github.com/tejasbankar99).
 
 ---
@@ -67,20 +64,24 @@ Explore my other repositories and experiments on [GitHub](https://github.com/tej
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=tejasbankar99&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=tejasbankar99\&show_icons=true\&theme=transparent\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tejasbankar99&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=tejasbankar99\&layout=compact\&theme=transparent\&hide_border=true)" height="165" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tejasbankar99&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tejasbankar99&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
 ## 🤝 Connect With Me
 
-\
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejas-bankar-88042a32a/)
 
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejasbankar99)
+
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/TejasBankak99)
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Building, breaking, learning, and building again."\</i>
-\</p>
-
+<p align="center">
+  <i>"Building, breaking, learning, and building again."</i>
+</p>
 
 > **"I build what I imagine."** 
