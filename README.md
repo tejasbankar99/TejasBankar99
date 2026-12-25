@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Tejas Bankar 👋</h1><h3 align="center">Software Developer · Computer Engineering Student · Backend & AI/ML Enthusiast</h3><p align="center">
+<h1 align="center">Hey, I'm Tejas Bankar 👋</h1><h3 align="center">Java Full Stack Developer · Computer Engineering Student · Backend & AI/ML Enthusiast</h3><p align="center">
   <a href="https://github.com/tejasbankar99">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
@@ -7,6 +7,9 @@
   </a>
   <a href="https://x.com/TejasBankak99">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+  <a href="https://leetcode.com/u/Tejasbankar05/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode">
   </a>
 </p><p align="center">
   <em>Curious mind. Constant learner. Building one project at a time.</em>
@@ -33,26 +36,12 @@ I like turning ideas into practical applications, solving problems through code,
   <strong>Tools</strong><br>
   <img src="https://skillicons.dev/icons?i=git,github,postman,maven,idea,vscode" alt="Git, GitHub, Postman, Maven, IntelliJ IDEA and VS Code">
 </p><p>
-  <strong>Core CS</strong><br>
-  <code>DSA</code> &nbsp; <code>OOP</code> &nbsp; <code>DBMS</code> &nbsp; <code>Operating Systems</code> &nbsp; <code>Computer Networks</code>
-</p>🚀 Featured Projects
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏥 MediLocker</h3>
-      <p>A privacy-focused digital healthcare platform for secure medical record management, patient-controlled access, and AI-assisted health insights.</p>
-      <p><strong>Focus:</strong> Healthcare · Privacy · AI</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎧 IoT Migraine Relief Headset</h3>
-      <p>An IoT-based healthcare solution exploring migraine relief through vibration therapy, guided breathing, and music therapy.</p>
-      <p><strong>Focus:</strong> IoT · Embedded Systems · Healthcare</p>
-    </td>
-  </tr>
-</table><p align="center">
-  <a href="https://github.com/tejasbankar99?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-2F81F7?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories">
-  </a>
+  <strong>Core Computer Science</strong><br>
+  <img src="https://img.shields.io/badge/DSA-1F6FEB?style=for-the-badge" alt="Data Structures and Algorithms">
+  <img src="https://img.shields.io/badge/OOP-8250DF?style=for-the-badge" alt="Object-Oriented Programming">
+  <img src="https://img.shields.io/badge/DBMS-0A7EA4?style=for-the-badge" alt="DBMS">
+  <img src="https://img.shields.io/badge/Operating_Systems-238636?style=for-the-badge" alt="Operating Systems">
+  <img src="https://img.shields.io/badge/Computer_Networks-D97706?style=for-the-badge" alt="Computer Networks">
 </p>🌱 Currently Working On
 Area	Focus
 ☕ Java	DSA and problem solving
@@ -70,7 +59,8 @@ Area	Focus
 <p align="center">
   <a href="https://www.linkedin.com/in/tejas-bankar-88042a32a/">LinkedIn</a> &nbsp; • &nbsp;
   <a href="https://github.com/tejasbankar99">GitHub</a> &nbsp; • &nbsp;
-  <a href="https://x.com/TejasBankak99">X</a>
+  <a href="https://x.com/TejasBankak99">X</a> &nbsp; • &nbsp;
+  <a href="https://leetcode.com/u/Tejasbankar05/">LeetCode</a>
 </p><p align="center">
   <em>"Building, breaking, learning, and building again."</em>
   <br><br>
