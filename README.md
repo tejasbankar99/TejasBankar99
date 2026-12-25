@@ -1,14 +1,14 @@
 <h1 align="center">Hey, I'm Tejas Bankar 👋</h1><h3 align="center"> Software Developer | Spring Boot | React | REST APIs | AI/ML Explorer</h3><p align="center">
-  <a href="https://www.linkedin.com/in/tejas-bankar-88042a32a/">
+  <a href="https://www.linkedin.com/in/tejas-bankar-88042a32a/" style="text-decoration:none;">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://leetcode.com/u/Tejasbankar05/">
+  <a href="https://leetcode.com/u/Tejasbankar05/" style="text-decoration:none;">
     <img src="https://img.shields.io/badge/LeetCode-Tejasbankar05-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode">
   </a>
-  <a href="https://x.com/TejasBankak99">
+  <a href="https://x.com/TejasBankak99" style="text-decoration:none;">
     <img src="https://img.shields.io/badge/X-@TejasBankak99-000000?style=flat-square&logo=x&logoColor=white" alt="X">
   </a>
-  <a href="mailto:bankartejas05@gmail.com">
+  <a href="mailto:bankartejas05@gmail.com" style="text-decoration:none;">
     <img src="https://img.shields.io/badge/Email-bankartejas05%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p><p align="center">
