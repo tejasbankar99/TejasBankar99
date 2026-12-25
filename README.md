@@ -54,11 +54,11 @@ I'm focused on building full-stack applications with Java, Spring Boot, and mode
   <img height="135" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tejasbankar99&theme=tokyonight" alt="Tejas's GitHub contribution activity over the last year">
 </p><table align="center" border="0" cellpadding="0" cellspacing="0">
   <tr>
-    <td align="center" valign="middle">
-      <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tejasbankar99&theme=tokyonight" alt="Tejas's GitHub statistics">
+    <td align="center" valign="middle" width="60%">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tejasbankar99&theme=tokyonight" alt="Tejas's GitHub contribution activity over the last year">
     </td>
-    <td align="center" valign="middle">
-      <img height="165" src="https://streak-stats.demolab.com?user=tejasbankar99&theme=tokyonight&hide_border=true&card_width=420&card_height=165" alt="Tejas's GitHub contribution streak">
+    <td align="center" valign="middle" width="40%">
+      <img width="100%" src="https://streak-stats.demolab.com?user=tejasbankar99&theme=tokyonight&hide_border=true&card_width=380&card_height=165" alt="Tejas's current GitHub contribution streak">
     </td>
   </tr>
 </table>
