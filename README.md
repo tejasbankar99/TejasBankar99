@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Tejas Bankar 👋</h1><h3 align="center">Java Full Stack Developer | Spring Boot | React | REST APIs | AI/ML Explorer</h3><p align="center">
+<h1 align="center">Hey, I'm Tejas Bankar 👋</h1><h3 align="center">Software Developer | Spring Boot | React | REST APIs | AI/ML Explorer</h3><p align="center">
   <a href="https://www.linkedin.com/in/tejas-bankar-88042a32a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;
   <a href="https://leetcode.com/u/Tejasbankar05/"><img src="https://img.shields.io/badge/LeetCode-Tejasbankar05-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>&nbsp;
   <a href="https://x.com/TejasBankak99"><img src="https://img.shields.io/badge/X-@TejasBankak99-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>&nbsp;
