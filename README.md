@@ -1,87 +1,83 @@
+::: {align="center"}
 # Hey, I'm Tejas Bankar 👋
 
-### Software Developer | Computer Engineering Student | AI/ML Enthusiast
+### Software Developer \| Computer Engineering Student \| Backend & AI/ML Enthusiast
 
-I'm a third-year B.Tech Computer Engineering student at **VIT Pune**, passionate about building software solutions and exploring emerging technologies.
+Building useful things, learning continuously, and turning ideas into
+working projects.
 
-I enjoy turning ideas into practical applications, solving problems through code, and continuously learning new technologies.
+[![GitHub](https://img.shields.io/badge/GitHub-tejasbankar99-181717?style=for-the-badge&logo=github)](https://github.com/tejasbankar99)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/tejas-bankar-88042a32a/)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x)](https://x.com/TejasBankak99)
+:::👨‍💻 About Me
+I'm a third-year B.Tech Computer Engineering student at Vishwakarma
+Institute of Technology (VIT), Pune.
 
-- 🎓 Computer Engineering @ VIT Pune
-- 💻 Interested in Software Development, Backend Engineering & AI/ML
-- 🚀 Building real-world projects and exploring new technologies
-- 🧠 Currently strengthening DSA and full-stack development
-- 🤝 Open to collaborations, hackathons, and open-source contributions
+I enjoy solving problems, exploring new technologies, and building
+practical software projects. My current focus is strengthening my
+programming fundamentals and developing backend engineering skills with
+Java.
+- 🎓 Studying Computer Engineering at VIT Pune
+- 💻 Interested in software development and backend engineering
+- 🧩 Practising Data Structures and Algorithms using Java
+- 🌱 Learning Spring Boot and exploring AI/ML
+- 🤝 Open to project collaborations, hackathons, and open-source
+  contributions
+🛠️ Tech Stack
+Languages
 
----
 
-## 🛠️ Technical Skills
 
-**Programming Languages**  
-`Java` `Python` `SQL`
+Web Development
 
-**Python Libraries**  
-`NumPy` `Pandas` `Matplotlib`
 
-**Frontend Development**  
-`HTML5` `CSS3` `JavaScript` `React.js`
 
-**Backend & Frameworks**  
-`Spring Boot` `Spring MVC` `Spring Security` `Spring Data JPA` `Hibernate` `REST APIs`
 
-**Databases**  
-`MySQL` `PostgreSQL` `MongoDB`
+Backend & Databases
 
-**Tools & Platforms**  
-`Git` `GitHub` `Postman` `Maven` `IntelliJ IDEA`
 
-**Core Computer Science**  
-`Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks`
 
----
 
-## 🚀 Featured Projects
+Tools
 
-### MediLocker
-A privacy-focused digital healthcare platform designed for secure medical record management, patient-controlled access, and AI-assisted health insights.
 
-### IoT-Based Migraine Relief Headset
-An IoT-enabled healthcare solution integrating vibration therapy, guided breathing, and music therapy for migraine relief.
 
-### More Projects
-Explore my other repositories and experiments on [GitHub](https://github.com/tejasbankar99).
 
----
+Core CS Concepts
+Data Structures & Algorithms · Object-Oriented Programming · DBMS
+· Operating Systems · Computer Networks
+🚀 Featured Projects
+MediLocker
+A privacy-focused digital healthcare platform for managing medical
+records securely, supporting patient-controlled access, and providing
+AI-assisted health insights.
+IoT-Based Migraine Relief Headset
+An IoT healthcare project exploring migraine relief through vibration
+therapy, guided breathing, and music therapy.
+Visit my repositories for more projects, experiments, and ongoing
+work.
 
-## 🎯 Current Focus
 
-- Strengthening Data Structures & Algorithms.
-- Building backend applications using Java and Spring Boot.
-- Exploring Data Science, AI/ML, and LLMs.
-- Developing scalable full-stack applications.
-- Contributing to meaningful software projects.
+🎯 What I'm Working On
+- Improving problem-solving skills through Java and DSA.
+- Learning backend development with Java and Spring Boot.
+- Strengthening SQL, DBMS, and core computer science fundamentals.
+- Exploring AI, machine learning, and LLM-based applications.
+- Building projects that solve practical problems.
+📊 GitHub Statistics
+::: {align="center"}
+```{=html}
+<!-- If these cards stop loading, see the troubleshooting note below. -->
+```
+`<img height="165" src="https://github-readme-stats.vercel.app/api?username=tejasbankar99&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Tejas's GitHub statistics" />`{=html}
+`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasbankar99&layout=compact&theme=tokyonight&hide_border=true" alt="Tejas's most-used programming languages" />`{=html}
+:::🤝 Connect With Me
+- LinkedIn:
+  tejas-bankar
+- GitHub: @tejasbankar99
+- X: @TejasBankak99
+::: {align="center"}
+*"Building, breaking, learning, and building again."*
 
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tejasbankar99&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tejasbankar99&layout=compact&theme=transparent&hide_border=true)
-
----
-
-## 🤝 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejas-bankar-88042a32a/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejasbankar99)
-
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/TejasBankak99)
-
----
-
-<p align="center">
-  <i>"Building, breaking, learning, and building again."</i>
-</p>
-
-> **"I build what I imagine."** 
+**I build what I imagine.**
+:::
